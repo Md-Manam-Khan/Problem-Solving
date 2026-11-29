@@ -5,16 +5,13 @@ public:
     {
         ios_base::sync_with_stdio(false);
 		cin.tie(nullptr);
-        int i = 0;
-        vector <int> a;
-        while (i < n)
+        vector <int> ans;
+        for(int i=0; i < nums.size()/2; i++)
         {
-            int j = i + n;
-            a.push_back(nums[i]);
-            a.push_back(nums[j]);
-            ++i;
+            ans.push_back(nums[i]);
+            ans.push_back(nums[i+n]);
         }
-        return a;
+        return ans;
     }
 };
 
