@@ -5,13 +5,12 @@ public:
     {
         ios_base::sync_with_stdio(false);
         cin.tie(nullptr);
-        int xo = 0;
+        int x = 0;
         for (int i = 0; i < n; i++)
         {
-            int x = start + (2 * i);
-            xo ^= x;
+            x ^= start + (2 * i);
         }
-        return xo;
+        return x;
     }
 };
 
