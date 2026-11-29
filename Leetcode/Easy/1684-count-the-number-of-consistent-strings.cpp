@@ -3,6 +3,8 @@ class Solution
 public:
     int countConsistentStrings(string &allowed, vector<string>& words) 
     {
+        ios_base::sync_with_stdio(false);
+		cin.tie(nullptr);
         int match = words.size();
         for (int i = 0; i < words.size(); i++)
         {
