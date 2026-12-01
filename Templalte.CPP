@@ -8,20 +8,6 @@ using ld = long double;
 using str = string;
 template <typename T>
 using vec = vector<T>;
-#define fi first
-#define se second
-#define pf push_front
-#define pb push_back
-#define pof pop_front
-#define pob pop_back
-#define ins insert
-#define mpr make_pair
-#define sz(x) ((ll)(x).size())
-#define all(x) (x).begin(),(x).end()
-#define YES cout<<"YES\n"
-#define NO cout<<"NO\n"
-#define yes cout<<"Yes\n"
-#define no cout<<"No\n"
 using vll = vec <ll>;
 using vvll = vec <vector <ll>>;
 using vc = vec <char>;
@@ -50,6 +36,22 @@ constexpr ull MaxULL = numeric_limits<ull>::max();
 constexpr ld MaxLD = numeric_limits<ld>::max();
 constexpr ll MinLL = numeric_limits<ll>::lowest();
 constexpr ld MinLD = numeric_limits<ld>::lowest();
+#define fi first
+#define se second
+#define pf push_front
+#define pb push_back
+#define pof pop_front
+#define pob pop_back
+#define ins insert
+#define mpr make_pair
+#define sz(x) ((ll)(x).size())
+#define all(x) (x).begin(),(x).end()
+#define YES cout<<"YES\n"
+#define NO cout<<"NO\n"
+#define yes cout<<"Yes\n"
+#define no cout<<"No\n"
+#define upb(a,x) (upper_bound(all(a), x) - (a).begin())
+#define lpb(a,x) (lower_bound(all(a), x) - (a).begin())
 vector<bool> sieve(int n) 
 {
     vector<bool> prime(n + 1, true);
