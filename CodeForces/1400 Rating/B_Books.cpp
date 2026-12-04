@@ -89,14 +89,38 @@ int main()
     {
         cin>>l;
     }
-    vll b;
+    sll b;
     for (i = 0; i < n - 1; i++)
     {
-        for (j = i + 1; j < n; j++)
+        total = a[i];
+        cnt = 1;
+        if (total <= x)
         {
-            if ((a[i] + a[j]) <= x)
+            for (j = i + 1; j < n; j++)
+            {
+                total += a[j];
+                if (total <= x)
+                {
+                    ++cnt;
+                }
+                else if (total > x)
+                {
+                    b.ins(cnt);
+                    break;
+                }
+                if (j == (n - 1))
+                {
+                    b.ins(cnt);
+                }
+            }
+        }
+        else
+        {
+            b.ins(0);
         }
     }
-    cout<<"\n";
+    auto it = b.begin();
+    advance(it, b.size() - 1);
+    cout<<*it<<"\n";
     return 0;
 } 
