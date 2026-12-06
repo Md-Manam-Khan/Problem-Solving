@@ -1,7 +1,10 @@
-class Solution {
+class Solution 
+{
 public:
     int findPermutationDifference(string s, string t) 
     {
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
         unordered_map <char, int> a;
         for (int i = 0; i < t.size(); i++)
         {
