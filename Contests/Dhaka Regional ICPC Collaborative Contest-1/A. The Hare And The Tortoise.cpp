@@ -86,21 +86,25 @@ int main()
     cin>>testCases;
     while(testCases--)
     {
-        cin>>n;
-        vc a(n);
+        vll a(6);
         for (auto &l : a)
         {
             cin>>l;
         }
-        for (i = n - 2; i >= 0; i--)
+        x = a[0] * a[1];
+        n = ((a[2] * pow(a[3], 2)) / 2) + ((a[4] * pow(a[5], 2)) / 2);
+        if (x > n)
         {
-            if ((a[i] != a[i + 1]) && (i != (n - 1)))
-            {
-                a.erase(a.begin() + i + 1);
-                ++i;
-            }
+            cout<<"Tortoise\n";
         }
-        cout<<a.size()<<"\n";
+        else if (x < n)
+        {
+            cout<<"Hare\n";
+        }
+        else
+        {
+            cout<<"Draw\n";
+        }
     }
     cout<<"\n";
     return 0;
