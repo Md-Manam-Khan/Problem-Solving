@@ -12,12 +12,9 @@ public:
         }
         for (int i = 0; i < operations.size(); i++)
         {
-            int x = operations[i][0];
-            int y = operations[i][1];
-            int z = a[x];
-            nums[z] = y;
-            a.erase(x);
-            a[y] = z; 
+            int pos= a[operations[i][0]];
+            nums[pos] = operations[i][1];
+            a[operations[i][1]] = pos;
         }
         return nums;
     }
