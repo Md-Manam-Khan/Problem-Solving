@@ -77,7 +77,7 @@ int main()
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     ll testCases, i, j, n, x, k;
-    ll total = 0, sum = 0, cnt = 0, even = 0, odd = 0;
+    ll total = 0, sum = 0, count = 0, even = 0, odd = 0;
     ld d, y, z;
     char c, c1, c2;
     str s, s1, s2;
