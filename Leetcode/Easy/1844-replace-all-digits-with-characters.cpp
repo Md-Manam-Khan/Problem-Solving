@@ -1,7 +1,10 @@
-class Solution {
+class Solution 
+{
 public:
-    string replaceDigits(string s) 
+    string replaceDigits(string &s) 
     {
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
         for (int i = 0; i < s.size(); i++)
         {
             if ((i % 2) != 0)
