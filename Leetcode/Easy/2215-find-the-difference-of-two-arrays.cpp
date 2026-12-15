@@ -3,6 +3,8 @@ class Solution
 public:
     vector<vector<int>> findDifference(vector<int>& nums1, vector<int>& nums2) 
     {
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
         vector<vector<int>> a;
         unordered_set <int> temp1;
         unordered_set <int> temp2;
