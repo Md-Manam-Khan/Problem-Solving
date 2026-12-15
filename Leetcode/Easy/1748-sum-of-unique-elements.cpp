@@ -6,9 +6,9 @@ public:
         ios_base::sync_with_stdio(false);
         cin.tie(nullptr);
         unordered_map <int, int> a;
-        for (int i = 0; i < nums.size(); i++)
+        for (auto &i : nums)
         {
-            ++a[nums[i]];
+            ++a[i];
         }
         int count = 0;
         for (auto &[int1, int2] : a)
