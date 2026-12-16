@@ -3,6 +3,8 @@ class Solution
 public:
     int maxProductDifference(vector<int>& nums) 
     {
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
         sort(nums.begin(), nums.end());
         return abs((nums[nums.size() - 1] * nums[nums.size() - 2]) - (nums[0] * nums[1]));
     }
