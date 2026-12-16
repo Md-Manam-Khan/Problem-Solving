@@ -3,6 +3,8 @@ class Solution
 public:
     vector<int> targetIndices(vector<int>& nums, int &target) 
     {
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
         sort(nums.begin(), nums.end());
         vector <int> a;
         for (int i = 0; i < nums.size(); i++)
