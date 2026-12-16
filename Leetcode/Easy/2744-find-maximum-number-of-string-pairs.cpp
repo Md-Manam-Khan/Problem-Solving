@@ -5,19 +5,18 @@ public:
     {
         ios_base::sync_with_stdio(false);
         cin.tie(nullptr);
-        unordered_map <string, int> a;
-        for (int i = 0; i < words.size(); i++)
+        int count = 0;
+        for(int i = 0; i<words.size(); i++)
         {
             string s = words[i];
-            sort(s.begin(), s.end());
-            ++a[s];
-        }
-        int count = 0;
-        for (auto &[str, num] : a)
-        {
-            if (num > 1)
+            reverse(s.begin(), s.end());
+            for(int j = i + 1; j < words.size(); j++)
             {
-                ++count;
+                if(s == words[j])
+                {
+                    ++count;
+                    break;
+                }
             }
         }
         return count;
