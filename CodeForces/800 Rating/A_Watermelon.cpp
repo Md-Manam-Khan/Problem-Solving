@@ -1,24 +1,13 @@
 #include<bits/stdc++.h>
 using namespace std;
-int test(int &w)
+using ll = long long;
+int main ()
 {
-    if ((w == 2) || (w % 2 != 0))
-    {
-        return 2;
-    }
-    else
-    {
-        return 1;
-    }
-}
-int main()
-{
-    ios::sync_with_stdio(false);
+    ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
-    int we, judge;
-    cin>>we;
-    judge = test(we);
-    if (judge == 1)
+    ll weight;
+    cin>>weight;
+    if (((weight % 2) == 0) && (weight != 2))
     {
         cout<<"YES";
     }
