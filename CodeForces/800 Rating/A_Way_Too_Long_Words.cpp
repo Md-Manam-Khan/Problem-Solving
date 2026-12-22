@@ -1,26 +1,25 @@
 #include<bits/stdc++.h>
 using namespace std;
-void judge (string word) //internationalization [20]
+using ll = long long;
+using str = string;
+int main ()
 {
-    int length = word.length(); //20
-    if (length > 10)
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    ll number;
+    cin>>number;
+    while(number--)
     {
-        cout<<word[0]<<length - 2<<word[length-1]<<endl;
-    }
-    else
-    { 
-        cout<<word<<endl;
-    }
-}
-int main()
-{
-    int i, n;
-    string x;
-    cin>>n; //1
-    for (i=0; i < n; i++)
-    {
-        cin>>x; //internationalization
-        judge(x);
+        str word;
+        cin>>word;
+        if (word.size() <= 10)
+        {
+            cout<<word<<"\n";
+        }
+        else
+        {
+            cout<<word[0]<<word.size() - 2<<word[word.size() - 1]<<"\n";
+        }
     }
     return 0;
 }
