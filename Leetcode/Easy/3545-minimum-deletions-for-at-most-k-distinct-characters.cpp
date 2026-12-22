@@ -11,13 +11,12 @@ public:
             ++alphabet[s[i]];
         }
         multiset <int> uniqueMultiSet;
-        int count = 0, uniques = 0;
+        int uniques = 0;
         for (auto &[character,integer] : alphabet)
         {
             if (integer != 0)
             {
                 uniqueMultiSet.insert(integer);
-                count += integer;
                 ++uniques;
             }
         }
@@ -25,14 +24,14 @@ public:
         {
             return 0;
         }
-        int count2 = 0;
+        int count = 0;
         vector <int> uniquewords(uniqueMultiSet.begin(), uniqueMultiSet.end());
         reverse(uniquewords.begin(), uniquewords.end());
         for (int i = 0; i < k; i++)
         {
-            count2 += uniquewords[i];
+            count += uniquewords[i];
         }
-        return count - count2;
+        return s.size()  - count;
     }
 };
 
