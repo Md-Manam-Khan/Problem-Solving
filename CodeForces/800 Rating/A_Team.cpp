@@ -16,5 +16,5 @@ int main ()
             ++solvedProblem;
         }
     }
-    cout<<solvedProblem;
+    cout<<solvedProblem<<"\n";
 }
