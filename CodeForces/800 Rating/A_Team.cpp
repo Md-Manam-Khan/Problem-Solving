@@ -1,33 +1,20 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int god (int s[], int i)
+using ll = long long;
+int main ()
 {
-    int z = s[0]+s[1]+s[2];
-    if (z >= 2)
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    ll problemCount, solvedProblem = 0;
+    cin>>problemCount;
+    while (problemCount--)
     {
-        return i;
-    }
-    else
-    {
-        return -1;
-    }
-}
-int main()
-{
-    int p, i, j, x, t = 0, s[3];
-    cin>>p; 
-    for (i=1; i<=p; i++)
-    {
-        for (j=0; j<3; j++)
+        ll vasya, petya, tonya;
+        cin>>vasya>>petya>>tonya;
+        if ((vasya + petya + tonya) >= 2)
         {
-            cin>>s[j];  // 1 0 2
-        }
-        x = god (s, i);
-        if (x == i)
-        {
-            t++;
+            ++solvedProblem;
         }
     }
-    cout<<t;
-    return 0;
+    cout<<solvedProblem;
 }
