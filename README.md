@@ -8,9 +8,9 @@ Source files per folder, as of 30 December 2026:
 
 | Platform | Solutions | Organized by |
 |---|---:|---|
-| [Codeforces](CodeForces/) | 208 | Problem rating (800–1400) |
+| [Codeforces](Codeforces/) | 208 | Problem rating (800–1400) |
 | [CodeChef](CodeChef/) | 199 | Difficulty range and topic |
-| [LeetCode](Leetcode/) | 86 | Difficulty (Easy, Medium) |
+| [LeetCode](LeetCode/) | 86 | Difficulty (Easy, Medium) |
 | [Beecrowd](Beecrowd/) | 37 | Category |
 | [Contests](Contests/) | 11 | Contest name |
 | [HackerRank](HackerRank/) | 8 | Domain |
@@ -41,7 +41,7 @@ Most solutions include `bits/stdc++.h`, which is specific to GCC.
 
 ## Automation
 
-A [GitHub Actions workflow](.github/workflows/) moves newly pushed LeetCode solution folders into `Leetcode/Easy`, `Leetcode/Medium` or `Leetcode/Hard`.
+A [GitHub Actions workflow](.github/workflows/) moves newly pushed LeetCode solution folders into `LeetCode/Easy`, `LeetCode/Medium` or `LeetCode/Hard`.
 
 ## Author
 

@@ -30,12 +30,12 @@ jobs:
         run: |
           set -e
 
-          mkdir -p Leetcode/Easy
-          mkdir -p Leetcode/Medium
-          mkdir -p Leetcode/Hard
+          mkdir -p LeetCode/Easy
+          mkdir -p LeetCode/Medium
+          mkdir -p LeetCode/Hard
 
           for dir in *-*; do
-            if [ -d "$dir" ] && [ "$dir" != "Leetcode" ]; then
+            if [ -d "$dir" ] && [ "$dir" != "LeetCode" ]; then
 
               cpp_file=$(find "$dir" -maxdepth 1 -type f -name "*.cpp" | head -n 1)
               readme_file=$(find "$dir" -maxdepth 1 -type f -name "README.md" | head -n 1)
@@ -85,7 +85,7 @@ jobs:
 
                   echo "Found: $folder_name"
 
-                  mv "$cpp_file" "Leetcode/$difficulty/${padded_number}-${problem_title}.cpp"
+                  mv "$cpp_file" "LeetCode/$difficulty/${padded_number}-${problem_title}.cpp"
 
                   rm -rf "$dir"
 
