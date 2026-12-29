@@ -8,8 +8,8 @@ Source files per folder, as of 30 December 2026:
 
 | Platform | Solutions | Organized by |
 |---|---:|---|
-| [Codeforces](Codeforces/) | 208 | Problem rating (800–1400) |
-| [CodeChef](Codechef/) | 199 | Difficulty range and topic |
+| [Codeforces](CodeForces/) | 208 | Problem rating (800–1400) |
+| [CodeChef](CodeChef/) | 199 | Difficulty range and topic |
 | [LeetCode](Leetcode/) | 86 | Difficulty (Easy, Medium) |
 | [Beecrowd](Beecrowd/) | 37 | Category |
 | [Contests](Contests/) | 11 | Contest name |
